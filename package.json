@@ -1,0 +1,21 @@
+{
+  "name": "seoul-snow-alley",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build --base=./",
+    "preview": "vite preview --host 127.0.0.1",
+    "check": "node tools/verify.mjs",
+    "offline": "npm run build && node tools/offline.mjs",
+    "models": "node tools/models.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0",
+    "vite": "8.4.2"
+  }
+}

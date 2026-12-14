@@ -1,0 +1,143 @@
+{
+  "errors": [],
+  "performance": [
+    {
+      "mobile": false,
+      "quality": 0,
+      "resolution": [
+        1140,
+        684
+      ],
+      "durationMs": 3217,
+      "frames": 193,
+      "fps": 60,
+      "p95ms": 16.8,
+      "drawCalls": [
+        140,
+        140
+      ],
+      "triangles": [
+        640678,
+        640678
+      ],
+      "textures": 29,
+      "geometries": 160
+    },
+    {
+      "mobile": false,
+      "quality": 1,
+      "resolution": [
+        1440,
+        864
+      ],
+      "durationMs": 3217,
+      "frames": 193,
+      "fps": 60,
+      "p95ms": 16.7,
+      "drawCalls": [
+        141,
+        181
+      ],
+      "triangles": [
+        695800,
+        885058
+      ],
+      "textures": 30,
+      "geometries": 160
+    },
+    {
+      "mobile": false,
+      "quality": 2,
+      "resolution": [
+        1600,
+        960
+      ],
+      "durationMs": 3217,
+      "frames": 193,
+      "fps": 60,
+      "p95ms": 16.8,
+      "drawCalls": [
+        145,
+        257
+      ],
+      "triangles": [
+        731188,
+        1248390
+      ],
+      "textures": 31,
+      "geometries": 160
+    },
+    {
+      "mobile": false,
+      "quality": 3,
+      "resolution": [
+        1600,
+        960
+      ],
+      "durationMs": 3200,
+      "frames": 192,
+      "fps": 60,
+      "p95ms": 16.7,
+      "drawCalls": [
+        149,
+        260
+      ],
+      "triangles": [
+        790064,
+        1306706
+      ],
+      "textures": 31,
+      "geometries": 160
+    },
+    {
+      "mobile": true,
+      "quality": 1,
+      "resolution": [
+        707,
+        1534
+      ],
+      "durationMs": 3200,
+      "frames": 192,
+      "fps": 60,
+      "p95ms": 16.8,
+      "drawCalls": [
+        137,
+        178
+      ],
+      "triangles": [
+        688564,
+        878382
+      ],
+      "textures": 28,
+      "geometries": 142
+    }
+  ],
+  "checks": [
+    "보행과 뒤돌아보기, R 원위치",
+    "H 안내 숨김, 감상 모드 전환, F PNG 저장",
+    "날씨 프리셋 7개, 환경 슬라이더 12개, 초기화와 FPS",
+    "음소거 전환, Esc 마우스 해제",
+    "여덟 지점 3회 순환 후 지오메트리, 텍스처 및 프로그램 수 안정",
+    "모바일 화면에서 터치 이동, 회전, 설정, 감상 모드 복귀"
+  ],
+  "browser": "159.0.8154.58",
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2 Max, Unspecified Version)",
+  "pointerLock": true,
+  "memory": [
+    {
+      "geometries": 162,
+      "textures": 31,
+      "programs": 42
+    },
+    {
+      "geometries": 162,
+      "textures": 31,
+      "programs": 42
+    },
+    {
+      "geometries": 162,
+      "textures": 31,
+      "programs": 42
+    }
+  ]
+}

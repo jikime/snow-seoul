@@ -1,0 +1,150 @@
+{
+  "errors": [],
+  "performance": [
+    {
+      "mobile": false,
+      "quality": 0,
+      "resolution": [
+        1140,
+        684
+      ],
+      "durationMs": 3217,
+      "frames": 193,
+      "fps": 60,
+      "p95ms": 16.8,
+      "drawCalls": [
+        93,
+        93
+      ],
+      "triangles": [
+        431038,
+        431038
+      ],
+      "textures": 29,
+      "geometries": 162
+    },
+    {
+      "mobile": false,
+      "quality": 1,
+      "resolution": [
+        1440,
+        864
+      ],
+      "durationMs": 3217,
+      "frames": 193,
+      "fps": 60,
+      "p95ms": 16.7,
+      "drawCalls": [
+        105,
+        145
+      ],
+      "triangles": [
+        519940,
+        713518
+      ],
+      "textures": 30,
+      "geometries": 162
+    },
+    {
+      "mobile": false,
+      "quality": 2,
+      "resolution": [
+        1600,
+        960
+      ],
+      "durationMs": 3217,
+      "frames": 193,
+      "fps": 60,
+      "p95ms": 16.7,
+      "drawCalls": [
+        125,
+        237
+      ],
+      "triangles": [
+        624388,
+        1153110
+      ],
+      "textures": 31,
+      "geometries": 162
+    },
+    {
+      "mobile": false,
+      "quality": 3,
+      "resolution": [
+        1600,
+        960
+      ],
+      "durationMs": 3217,
+      "frames": 193,
+      "fps": 60,
+      "p95ms": 16.7,
+      "drawCalls": [
+        140,
+        251
+      ],
+      "triangles": [
+        775084,
+        1303246
+      ],
+      "textures": 31,
+      "geometries": 162
+    },
+    {
+      "mobile": true,
+      "quality": 1,
+      "resolution": [
+        707,
+        1534
+      ],
+      "durationMs": 3216,
+      "frames": 193,
+      "fps": 60,
+      "p95ms": 16.7,
+      "drawCalls": [
+        101,
+        142
+      ],
+      "triangles": [
+        512704,
+        706842
+      ],
+      "textures": 28,
+      "geometries": 104
+    }
+  ],
+  "checks": [
+    "키보드와 마우스로 입구에서 끝까지 보행, 승용차 서행과 환경음",
+    "보행과 뒤돌아보기, R 원위치",
+    "H 안내 숨김, 감상 모드 전환, F PNG 저장",
+    "날씨 프리셋 7개, 환경 슬라이더 12개, 초기화와 FPS",
+    "음소거 전환, Esc 마우스 해제",
+    "여덟 지점 3회 순환 후 지오메트리, 텍스처 및 프로그램 수 안정",
+    "모바일 화면에서 터치 이동, 회전, 설정, 감상 모드 복귀"
+  ],
+  "browser": "159.0.8154.58",
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2 Max, Unspecified Version)",
+  "route": {
+    "x": -3.7762174762617557,
+    "d": 63.76849802571019,
+    "carD": 15.975345778151224,
+    "audio": true
+  },
+  "pointerLock": true,
+  "memory": [
+    {
+      "geometries": 162,
+      "textures": 31,
+      "programs": 42
+    },
+    {
+      "geometries": 162,
+      "textures": 31,
+      "programs": 42
+    },
+    {
+      "geometries": 162,
+      "textures": 31,
+      "programs": 42
+    }
+  ]
+}

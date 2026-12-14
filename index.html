@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101b2d">
+  <title>눈 내리는 서울 · 성북동 겨울 산책</title>
+  <link rel="icon" href="./snow.svg">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <main aria-label="성북동 눈길 산책">
+    <canvas id="view" aria-label="눈 내리는 골목길. 방향키나 WASD로 걷고, 화면을 끌어 주변을 둘러보세요." tabindex="0"></canvas>
+    <div id="hud">
+      <header>
+        <h1>눈 내리는 서울 <span class="seal">雪</span></h1>
+        <div class="meta"><span data-icon="pin"></span>성북동<i></i>12월 15일<i></i><time>17:40</time><output id="fps"></output></div>
+      </header>
+      <section class="palette" aria-label="환경 설정">
+        <div class="dock glass">
+          <button id="weather" aria-expanded="false" aria-controls="presets"><span data-icon="snow"></span><span id="weatherName">함박눈</span><span data-icon="down"></span></button>
+          <b></b><button id="tune" data-icon="sliders" aria-label="환경 설정" title="환경 설정" aria-expanded="false" aria-controls="panel"></button>
+        </div>
+        <div id="presets" class="popover glass" hidden></div>
+        <div id="panel" class="popover glass" hidden>
+          <div class="panelTitle">환경 설정<button id="defaults">초기화</button></div>
+          <nav id="tabs"><button class="selected">날씨</button><button>빛과 색</button><button>카메라 · 소리</button></nav>
+          <div id="fields"></div>
+          <div class="quality"><span>그래픽 품질</span><select id="quality" aria-label="그래픽 품질"><option>낮음</option><option>보통</option><option>높음</option><option>최고</option></select></div>
+          <label class="quality">FPS 표시<input id="showFps" type="checkbox"></label>
+          <div class="actions"><button id="reset">처음 위치</button><button id="cinema">감상 모드</button><button id="save">사진 저장</button></div>
+        </div>
+      </section>
+      <div class="controls glass">
+        <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>이동</span>
+        <span><em data-icon="mouse"></em>둘러보기</span>
+        <span><kbd>Space</kbd>감상</span><span><kbd>F</kbd>촬영</span><span><kbd>H</kbd>숨기기</span>
+      </div>
+      <div class="corner">
+        <button id="sound" class="glass" aria-label="환경음 켜기" data-icon="mute"></button>
+        <button id="full" class="glass" aria-label="전체 화면" title="전체 화면" data-icon="expand"></button>
+      </div>
+      <div id="pad"><div></div></div>
+    </div>
+    <div id="notice" role="status"></div>
+    <div id="loader"><span data-icon="snow"></span><h2>눈 내리는 서울</h2><p>골목에 눈이 쌓이고 있어요</p></div>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
